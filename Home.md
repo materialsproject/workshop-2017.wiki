@@ -11,6 +11,15 @@ Welcome to the workshop-2017 wiki!
 
 The "primary" instructor is responsible for the section, and the "secondary" person is responsible to the primary, i.e. so the primary doesn't feel overwhelmed and can expect to be able to reach out to someone specific for help if desired.
 
+## Wed morning
+**Donny**&dagger;, and **Joey**&dagger; lead [Python/Jupyter primer](Python-Jupyter-Primer) (optional for participants)
+- 09:30-10:15 Basics of the Jupyter Notebook, running Python, basic data types
+- 10:15-10:45 Control flow
+- 10:45-11:05 Libraries
+- 11:05-11:20 break
+- 11:20-11:55 Writing Functions
+- 11:55-12:30 Dictionaries
+
 ## Thu morning
 - 09:30-09:45 [Intro](S0-Intro)
   - **Kristin**&dagger; gives welcome, overview of MP and of agenda for next two days
