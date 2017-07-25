@@ -39,7 +39,7 @@ The "primary" instructor is responsible for the section, and the "secondary" per
   - exercises: ...
 - 15:00-15:15 coffee
 - 15:15-16:30 [Pymatgen adventures](S4-Pymatgen-adventures)
-  - **Shyam**&dagger;, **Joey**&Dagger; Pymatgen adventures - case studies in materials science
+  - **Shyam**&dagger;, **Joey**&Dagger; Pymatgen adventures - case studies, use of MP API
   - exercises: ...
 
 ## Fri morning
