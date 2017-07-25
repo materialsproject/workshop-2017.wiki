@@ -12,45 +12,45 @@ Welcome to the workshop-2017 wiki!
 The "primary" instructor is responsible for the section, and the "secondary" person is responsible to the primary, i.e. so the primary doesn't feel overwhelmed and can expect to be able to reach out to someone specific for help if desired.
 
 ## Thu morning
-- 09:30-09:45 [Intro](S0 Intro)
+- 09:30-09:45 [Intro](S0-Intro)
   - **Kristin**&dagger; gives welcome, overview of MP and of agenda for next two days
-- 09:45-11:00 [Web site](S1 Web site)
+- 09:45-11:00 [Web site](S1-Website)
   - **Donny**&dagger;, **Miao**&Dagger; Web site - walk through apps and material detail pages
   - exercises: ...
 - 11:00-11:15 coffee break
-- 11:15-12:30 [API use](S2 API use)
+- 11:15-12:30 [API use](S1-API-use)
   - **John**&dagger;, **Donny**&Dagger; intro MPRester methods, query() syntax, mapidoc repo
   - exercises: ...
 - 12:30-13:30 lunch
 
 ## Thu afternoon
 - 13:30-13:45 catch-up/debugging
-- 13:45-15:00 [Pymatgen core use](S3 Pymatgen core use)
+- 13:45-15:00 [Pymatgen core use](S3-Pymatgen-core)
   - **Joey**&dagger;, **Matt**&Dagger; Pymatgen core use – going over useful functionality
   - exercises: ...
 - 15:00-15:15 coffee
-- 15:15-16:30 [Pymatgen adventures](S4 Pymatgen adventures)
+- 15:15-16:30 [Pymatgen adventures](S4-Pymatgen-adventures)
   - **Shyam**&dagger;, **Joey**&Dagger; Pymatgen adventures - case studies in materials science
   - exercises: ...
 
 ## Fri morning
 - 09:30-09:45 intro
-- 09:45-11:00 [Atomate intro](S5 Atomate intro)
+- 09:45-11:00 [Atomate intro](S5-Atomate-intro)
   - **Anubhav**&dagger;, **Shyam**&Dagger; Automatic workflows (Atomate) – a standard libary
   - exercises: ... (monitoring, debugging)
 - 11:00-11:15 coffee break
-- 11:15-12:30 [Atomate deep dive](S6 Atomate deep dive)
+- 11:15-12:30 [Atomate deep dive](S6-Atomate-deep-dive)
   - **Kiran**&dagger;, **Anubhav**&Dagger; Atomate deep dive - Fireworks and Custodian
   - exercises: ...
 - 12:30-13:30 lunch
 
 ## Fri afternoon
 - 13:30-13:45 catch-up/debugging
-- 13:45-15:00 [MongoDB](S7 MongoDB)
+- 13:45-15:00 [MongoDB](S7-MongoDB)
   - **Matt**&dagger;, **Kiran**&Dagger; Data management (MongoDB) – Advanced API queries, "Builders"
   - exercises: ...
 - 15:00-15:15 coffee
-- 15:15-16:30 [Contributing data to MP](S4 Contributing)
+- 15:15-16:30 [Contributing data to MP](S8-Contributing)
   - **Patrick**&dagger;, **Mackensie**&Dagger; introduce MPContribs
   - exercises: ...
 
