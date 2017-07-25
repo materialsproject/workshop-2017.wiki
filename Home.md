@@ -15,43 +15,43 @@ The "primary" instructor is responsible for the section, and the "secondary" per
 - 09:30-09:45 [Intro](S0 Intro)
   - **Kristin**&dagger; gives welcome, overview of MP and of agenda for next two days
 - 09:45-11:00 [Web site](S1 Web site)
-  - **Donny**&dagger;, **Miao**&Dagger; walk through selection of apps and material detail pages
+  - **Donny**&dagger;, **Miao**&Dagger; Web site - walk through apps and material detail pages
   - exercises: ...
 - 11:00-11:15 coffee break
 - 11:15-12:30 [API use](S2 API use)
-  - **Donny**&dagger;, **Patrick**&Dagger; intro MPRester methods, query() syntax, mapidoc repo
+  - **John**&dagger;, **Donny**&Dagger; intro MPRester methods, query() syntax, mapidoc repo
   - exercises: ...
 - 12:30-13:30 lunch
 
 ## Thu afternoon
 - 13:30-13:45 catch-up/debugging
 - 13:45-15:00 [Pymatgen core use](S3 Pymatgen core use)
-  - **Joey**&dagger;, **Murat**&Dagger; go over useful pmg functionality with example structures
+  - **Joey**&dagger;, **Matt**&Dagger; Pymatgen core use – going over useful functionality
   - exercises: ...
 - 15:00-15:15 coffee
-- 15:15-16:30 [A manual workflow](S4 A Manual workflow)
-  - **Shyam**&dagger;, **Joey**&Dagger; walk through a manual workflow.
+- 15:15-16:30 [Pymatgen adventures](S4 Pymatgen adventures)
+  - **Shyam**&dagger;, **Joey**&Dagger; Pymatgen adventures - case studies in materials science
   - exercises: ...
 
 ## Fri morning
 - 09:30-09:45 intro
-- 09:45-11:00 [Automating workflows (Fireworks)](S5 FireWorks)
-  - **Murat**&dagger;, **Shyam**&Dagger; automate previous manual workflow(s) with FireWorks
+- 09:45-11:00 [Atomate intro](S5 Atomate intro)
+  - **Anubhav**&dagger;, **Shyam**&Dagger; Automatic workflows (Atomate) – a standard libary
   - exercises: ... (monitoring, debugging)
 - 11:00-11:15 coffee break
-- 11:15-12:30 [Reusing workflows (MatMethods)](S6 MatMethods)
-  - **Kiran**&dagger;, **Murat**&Dagger; introduce a framework for composing/reusing workflows
+- 11:15-12:30 [Atomate deep dive](S6 Atomate deep dive)
+  - **Kiran**&dagger;, **Anubhav**&Dagger; Atomate deep dive - Fireworks and Custodian
   - exercises: ...
 - 12:30-13:30 lunch
 
 ## Fri afternoon
 - 13:30-13:45 catch-up/debugging
-- 13:45-15:00 [Querying your data (MongoDB)](S7 MongoDB)
-  - **Shyue**&dagger;, **Donny**&Dagger; review mongo syntax and interfaces (pymongo, pymatgen-db, flamyngo)
+- 13:45-15:00 [MongoDB](S7 MongoDB)
+  - **Matt**&dagger;, **Kiran**&Dagger; Data management (MongoDB) – Advanced API queries, "Builders"
   - exercises: ...
 - 15:00-15:15 coffee
 - 15:15-16:30 [Contributing data to MP](S4 Contributing)
-  - **Patrick**&dagger;, **Donny**&Dagger; introduce MPContribs
+  - **Patrick**&dagger;, **Mackensie**&Dagger; introduce MPContribs
   - exercises: ...
 
 # References
