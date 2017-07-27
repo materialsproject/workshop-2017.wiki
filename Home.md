@@ -27,15 +27,15 @@ The "primary" instructor is responsible for the section, and the "secondary" per
   - **Donny**&dagger;, **Miao**&Dagger; Web site - walk through apps and material detail pages
   - exercises: ...
 - 11:00-11:15 coffee break
-- 11:15-12:30 [API use](S1-API-use)
-  - **John**&dagger;, **Donny**&Dagger; intro MPRester methods, query() syntax, mapidoc repo
+- 11:15-12:30 [Pymatgen core use](S3-Pymatgen-core)
+  - **Joey**&dagger;, **Matt**&Dagger; Pymatgen core use – going over useful functionality
   - exercises: ...
 - 12:30-13:30 lunch
 
 ## Thu afternoon
 - 13:30-13:45 catch-up/debugging
-- 13:45-15:00 [Pymatgen core use](S3-Pymatgen-core)
-  - **Joey**&dagger;, **Matt**&Dagger; Pymatgen core use – going over useful functionality
+- 13:45-15:00 [API use](S1-API-use)
+  - **John**&dagger;, **Donny**&Dagger; intro MPRester methods, query() syntax, mapidoc repo
   - exercises: ...
 - 15:00-15:15 coffee
 - 15:15-16:30 [Pymatgen adventures](S4-Pymatgen-adventures)
@@ -55,12 +55,12 @@ The "primary" instructor is responsible for the section, and the "secondary" per
 
 ## Fri afternoon
 - 13:30-13:45 catch-up/debugging
-- 13:45-15:00 [MongoDB](S7-MongoDB)
-  - **Matt**&dagger;, **Kiran**&Dagger; Data management (MongoDB) – Advanced API queries, "Builders"
+- 13:45-15:00 [Contributing data to MP](S8-Contributing)
+  - **Patrick**&dagger;, **Mackensie**&Dagger; introduce MPContribs
   - exercises: ...
 - 15:00-15:15 coffee
-- 15:15-16:30 [Contributing data to MP](S8-Contributing)
-  - **Patrick**&dagger;, **Mackensie**&Dagger; introduce MPContribs
+- 15:15-16:30 [Free play](S7-MongoDB)
+  - **Matt**&dagger;, **Kiran**&Dagger; Integrative case studies based on participant feedback
   - exercises: ...
 
 # References
