@@ -49,7 +49,7 @@ The "primary" instructor is responsible for the section, and the "secondary" per
   - exercises: ... (monitoring, debugging)
 - 11:00-11:15 coffee break
 - 11:15-12:30 [Atomate deep dive](S6-Atomate-deep-dive)
-  - **Kiran**&dagger;, **Anubhav**&Dagger; Atomate deep dive - Fireworks and Custodian
+  - **Kiran**&dagger;, **Anubhav**&Dagger; Atomate deep dive - case studies
   - exercises: ...
 - 12:30-13:30 lunch
 
