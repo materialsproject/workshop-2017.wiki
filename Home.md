@@ -45,11 +45,11 @@ The "primary" instructor is responsible for the section, and the "secondary" per
 ## Fri morning
 - 09:30-09:45 intro
 - 09:45-11:00 [Software tools for calculating materials properties in high-throughput](S5-Workflows-intro)
-  - **Anubhav**&dagger;, **Shyam**&Dagger; Automatic workflows (Atomate) – a standard libary
+  - **Anubhav**&dagger;, **Shyam**&Dagger;
   - exercises: ... (monitoring, debugging)
 - 11:00-11:15 coffee break
 - 11:15-12:30 [Workflow walk through](S6-walk-through)
-  - **Kiran**&dagger;, **Anubhav**&Dagger; Atomate deep dive - case studies
+  - **Kiran**&dagger;, **Anubhav**&Dagger;
   - exercises: ...
 - 12:30-13:30 lunch
 
